@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 18 - JavaScript Plugins</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <!-- Exercise 18.1 -->
+    <h2 class="mb-4">Exercise 18.1 - Modal Popup</h2>
+
+    <!-- Button to Open Modal -->
+    <button class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#myModal">
+        Open Modal
+    </button>
+
+    <!-- Modal -->
+    <div class="modal fade" id="myModal">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        Bootstrap Modal
+                    </h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    Welcome to Bootstrap 5 Modal Popup.
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr class="my-5">
+
+    <!-- Exercise 18.2 -->
+    <h2 class="mb-4">Exercise 18.2 - Accordion</h2>
+
+    <div class="accordion" id="myAccordion">
+
+        <!-- Item 1 -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item1">
+
+                    What is Bootstrap?
+
+                </button>
+
+            </h2>
+
+            <div id="item1"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    Bootstrap is a popular CSS framework used for building responsive websites.
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Item 2 -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item2">
+
+                    What is a Modal?
+
+                </button>
+
+            </h2>
+
+            <div id="item2"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    A modal is a popup dialog box displayed over the webpage.
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Item 3 -->
+        <div class="accordion-item">
+
+            <h2 class="accordion-header">
+
+                <button class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#item3">
+
+                    What is an Accordion?
+
+                </button>
+
+            </h2>
+
+            <div id="item3"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#myAccordion">
+
+                <div class="accordion-body">
+                    An accordion is used to expand and collapse content sections.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

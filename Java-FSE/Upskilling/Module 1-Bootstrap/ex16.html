@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 16 - Positioning Utilities</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-5">
+
+    <!-- Exercise 16.1 -->
+    <h2 class="mb-4">Exercise 16.1 - Fixed Footer</h2>
+
+    <p>
+        Scroll down the page and observe that the footer remains fixed
+        at the bottom of the browser window.
+    </p>
+
+    <!-- Extra Content for Scrolling -->
+    <div style="height:1000px;">
+        <h4>Sample Content</h4>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Bootstrap Position Utilities Example.</p>
+        <p>Keep scrolling down...</p>
+        <p>Footer will remain visible at the bottom.</p>
+    </div>
+
+    <hr class="my-5">
+
+    <!-- Exercise 16.2 -->
+    <h2 class="mb-4">Exercise 16.2 - Badge Overlay on Image</h2>
+
+    <div class="position-relative d-inline-block">
+
+        <img src="https://i.pravatar.cc/200"
+             alt="Profile Image"
+             class="img-fluid rounded">
+
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            5
+        </span>
+
+    </div>
+
+</div>
+
+<!-- Fixed Footer -->
+<footer class="position-fixed bottom-0 start-0 w-100 bg-dark text-white text-center p-3">
+    Fixed Footer
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
